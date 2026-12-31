@@ -86,7 +86,9 @@ Y sin logo, pero igual de importantes: **Power BI** · **SQL** · **Pydantic** �
 
 ### 🌱 Ahora mismo
 
-Haciéndome más amiga de SQL, mejorando [mi portfolio](https://github.com/HelenDiMo/elena-diaz-beyond-the-resume) y buscando un equipo de datos, BI o IA.
+Haciéndome amiga de tantas herramientas nuevas que ya no sé a quién invitar a mi cumpleaños. Entre una y otra, mejoro [mi portfolio](https://github.com/HelenDiMo/elena-diaz-beyond-the-resume).
+
+💼 **Y sí, busco trabajo** en datos, BI o IA: en remoto, Madrid o Andalucía. Si sabes de algo, [escríbeme](mailto:elena.diazmoreno@gmail.com).
 
 ### 📊 Actividad en GitHub
 
