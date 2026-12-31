@@ -63,13 +63,6 @@ Sesiones que he preparado e impartido a mis compañeros de bootcamp.
   </tr>
 </table>
 
-### 💭 Cosas en las que creo
-
-- Antes de abrir un cuaderno, hay que saber quién va a decidir algo con él.
-- Si un dato es aproximado, se dice.
-- La IA propone y una persona decide.
-- Casi todo se entiende mejor con una buena historia.
-
 ### 🧰 Mi caja de herramientas
 
 <p>
