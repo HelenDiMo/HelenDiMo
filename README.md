@@ -8,6 +8,8 @@
 
 Gaditana en Madrid. Vengo de los hoteles y la contabilidad, y ahora me dedico a hacerles preguntas a los datos.
 
+🌍 Español (nativo) · Inglés (C1) · Francés (nivel medio)
+
 ### 🕹️ Pasa y toca algo
 
 - 🔍 **Averigua quién mató a Lord Aldridge** y, de paso, cómo busca la IA en tus documentos. [Abrir el caso](https://pildora-bootcamp-retrievers.vercel.app/)
