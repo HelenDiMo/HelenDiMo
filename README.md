@@ -12,12 +12,56 @@ Gaditana en Madrid. Vengo de los hoteles y la contabilidad, y ahora me dedico a 
 
 ### 🕹️ Pasa y toca algo
 
-- 🔍 **Averigua quién mató a Lord Aldridge** y, de paso, cómo busca la IA en tus documentos. [Abrir el caso](https://pildora-bootcamp-retrievers.vercel.app/)
-- 🛂 **Intenta cruzar una aduana intergaláctica.** Si rellenas mal el formulario, no pasas. [Probar suerte](https://masterclass-pydantic.vercel.app/)
-- 📸 **Conoce a un agente de IA sin memoria** que se fía demasiado de sus notas. [Ver sus fotos](https://pildora-bootcamp-memento-agentes.vercel.app/)
-- 🎬 **Quéjate de un rodaje (ficticio) en tu calle** y mira cómo lo clasifica la IA. [Poner la queja](https://helendimo.github.io/FilmCity-AI/)
-- 📍 **Descubre dónde abrir una empresa en España**, un proyecto hecho en equipo. [Ver el código](https://github.com/HelenDiMo/SiteWise)
-- 🏛️ **Busca restos del Día D** en un mapa para arqueólogos. [Explorar Normandía](https://github.com/HelenDiMo/archaios-data-Intelligence)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://helendimo.github.io/FilmCity-AI/"><img src="images/proyectos/filmcity.png" alt="Portal de FilmCity-AI para avisar de una incidencia" width="100%"></a>
+      <br><b><a href="https://helendimo.github.io/FilmCity-AI/">🎬 Quéjate de un rodaje en tu calle</a></b>
+      <br>FilmCity-AI clasifica tu queja y una persona decide. Caso ficticio, código real.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/HelenDiMo/SiteWise"><img src="images/proyectos/sitewise.png" alt="Mapa de municipios de SiteWise" width="100%"></a>
+      <br><b><a href="https://github.com/HelenDiMo/SiteWise">📍 Descubre dónde abrir una empresa</a></b>
+      <br>SiteWise compara los municipios de España. Hecho en equipo.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/HelenDiMo/TinderJob"><img src="images/proyectos/tinderjob.png" alt="TinderMatch, el buscador de TinderJob que compara tu CV con ofertas" width="100%"></a>
+      <br><b><a href="https://github.com/HelenDiMo/TinderJob">💘 Haz match con tu próximo trabajo</a></b>
+      <br>TinderJob compara tu CV con ofertas tecnológicas. Hecho en equipo.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/HelenDiMo/archaios-data-Intelligence"><img src="images/proyectos/archaios.png" alt="Panel de Power BI de Archaios con el mapa de Normandía" width="100%"></a>
+      <br><b><a href="https://github.com/HelenDiMo/archaios-data-Intelligence">🏛️ Busca restos del Día D</a></b>
+      <br>Archaios convierte registros de bombardeos en un mapa para arqueólogos.
+    </td>
+  </tr>
+</table>
+
+### 🕵️ Aprende algo con una historia
+
+Sesiones que he preparado e impartido a mis compañeros de bootcamp.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://pildora-bootcamp-retrievers.vercel.app/"><img src="images/proyectos/retrievers.png" alt="Portada de El caso de los Retrievers" width="100%"></a>
+      <br><b><a href="https://pildora-bootcamp-retrievers.vercel.app/">🔍 ¿Quién mató a Lord Aldridge?</a></b>
+      <br>Averígualo y entiende cómo busca la IA en tus documentos.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://masterclass-pydantic.vercel.app/"><img src="images/proyectos/pydantic.png" alt="Formulario de la aduana intergaláctica" width="100%"></a>
+      <br><b><a href="https://masterclass-pydantic.vercel.app/">🛂 Cruza una aduana intergaláctica</a></b>
+      <br>Si rellenas mal el formulario, no pasas.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://pildora-bootcamp-memento-agentes.vercel.app/"><img src="images/proyectos/memento.png" alt="Portada de la sesión sobre diseño de agentes" width="100%"></a>
+      <br><b><a href="https://pildora-bootcamp-memento-agentes.vercel.app/">📸 Conoce a un agente sin memoria</a></b>
+      <br>Se fía demasiado de sus notas.
+    </td>
+  </tr>
+</table>
 
 ### 💭 Cosas en las que creo
 
