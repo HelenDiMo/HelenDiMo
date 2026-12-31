@@ -49,6 +49,14 @@ Y sin logo, pero igual de importantes: **Power BI** · **SQL** · **Pydantic** �
 
 Haciéndome más amiga de SQL, mejorando [mi portfolio](https://github.com/HelenDiMo/elena-diaz-beyond-the-resume) y buscando un equipo de datos, BI o IA.
 
+### 📊 Actividad en GitHub
+
+<div align="center">
+
+![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=HelenDiMo&bg_color=0D1117&color=007880&line=00BEBE&point=d2a5e5&area=true&hide_border=true)
+
+</div>
+
 ### ☕ ¿Hablamos?
 
 [Portfolio](https://www.elena-diazmo.es/) · [LinkedIn](https://www.linkedin.com/in/elena-diazmo) · [Correo](mailto:elena.diazmoreno@gmail.com)
